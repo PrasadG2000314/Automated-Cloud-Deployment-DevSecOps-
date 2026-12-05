@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+# SSH Keys & Secrets
+*.pem
+*.key
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
